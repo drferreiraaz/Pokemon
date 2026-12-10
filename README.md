@@ -2,8 +2,6 @@
 
 Uma Pokédex interativa desenvolvida com **React** e **PokéAPI**, criada para explorar os Pokémon, consultar suas informações e descobrir seus tipos e atributos em uma interface visual e intuitiva.
 
-🔗 **Acesse a aplicação:** https://pokemon-henna-one.vercel.app/
-
 ---
 
 ## Sobre o projeto
